@@ -1220,6 +1220,7 @@ Rongxin Zhang
 - [Jovial David](https://github.com/jovialdavidd238-ui)
 - [TwoTATI](https://github.com/TwoTATI)
 - [Mohit](https://github.com/mohitsingh34)
+- [Fedor Konoplev](https://github.com/FedorKonoplev)
 - [nush1729](https://github.com/nush1729)
 - [Moh](https://github.com/mohmohwin2010)
 - [Rezwan Mahmud](https://github.com/rezwan0x01)
